@@ -175,7 +175,7 @@ for model_id in ${TEST_MODELS}; do
     # Case-insensitive substring match
     transcript_lower=$(echo "${transcript}" | tr '[:upper:]' '[:lower:]')
     expected_lower=$(echo "${expected}" | tr '[:upper:]' '[:lower:]')
-    if echo "${transcript_lower}" | grep -q "${expected_lower}"; then
+    if grep -q "${expected_lower}" <<< "${transcript_lower}"; then
       echo -e "  ${GREEN}PASS (contains '${expected}')${RESET}"
       RESULT_ROWS+=("${model_id}|PASS|${test_lang}|${transcript}")
       PASSED=$((PASSED + 1))
