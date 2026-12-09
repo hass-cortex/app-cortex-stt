@@ -55,6 +55,7 @@ impl TranscribeBridge {
             // Copy weights in: eval's resident-set probe measures them at load,
             // and a custom GGUF overwritten in place cannot SIGBUS the process.
             no_mmap: true,
+            ..Default::default()
         };
         let model =
             Model::load_with(model_path, &options).map_err(|e| AsrError::InferenceFailed {
@@ -204,7 +205,7 @@ fn resolve_language(requested: Option<&str>, declared: &[String]) -> Option<Stri
 /// This file is the only binding to the crate, so a dependency bump
 /// lands here anyway; `the_pinned_version_matches_cargo_toml` fails the
 /// build if the two ever disagree.
-pub const TRANSCRIBE_CPP_VERSION: &str = "0.5.2";
+pub const TRANSCRIBE_CPP_VERSION: &str = "0.6.0";
 
 fn map_engine_err(model_id: &str, max_audio_ms: i64, e: transcribe_cpp::Error) -> AsrError {
     use transcribe_cpp::Error as E;
