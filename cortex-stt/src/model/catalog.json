@@ -1,6 +1,6 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-10-22T23:04:50Z",
+  "generated_at": "2026-12-07T18:20:15Z",
   "source": "cjpais/Handy catalog.json",
   "models": [
     {
@@ -9,7 +9,7 @@
       "description": "Best all-around choice for English dictation",
       "family": "parakeet",
       "parameters": "618M",
-      "license": "cc-by-4.0",
+      "license": "other",
       "languages": [
         "en"
       ],
@@ -1365,7 +1365,7 @@
       "id": "granite-speech-5.0-470m-turboctc",
       "name": "Granite Speech 5.0 470M TurboCTC",
       "description": "Extremely fast English transcription, best on GPU",
-      "family": "granite5_ctc",
+      "family": "granite_speech5_ctc",
       "parameters": "473M",
       "license": "apache-2.0",
       "languages": [
@@ -2077,7 +2077,7 @@
       "description": "Accurate in many languages. Slow without a GPU",
       "family": "whisper",
       "parameters": "809M",
-      "license": "apache-2.0",
+      "license": "mit",
       "languages": [
         "af",
         "am",
@@ -2909,7 +2909,7 @@
       "id": "granite-speech-5.0-470m-turboctc-nc",
       "name": "Granite Speech 5.0 470M TurboCTC (Non-Commercial)",
       "description": "",
-      "family": "granite5_ctc",
+      "family": "granite_speech5_ctc",
       "parameters": "473M",
       "license": "cc-by-nc-sa-4.0",
       "languages": [
@@ -3016,7 +3016,7 @@
       "description": "",
       "family": "moonshine",
       "parameters": "62M",
-      "license": "mit",
+      "license": "other",
       "languages": [
         "ar"
       ],
@@ -3058,7 +3058,7 @@
       "description": "",
       "family": "moonshine",
       "parameters": "62M",
-      "license": "mit",
+      "license": "other",
       "languages": [
         "ja"
       ],
@@ -3100,7 +3100,7 @@
       "description": "",
       "family": "moonshine",
       "parameters": "62M",
-      "license": "mit",
+      "license": "other",
       "languages": [
         "ko"
       ],
@@ -3142,7 +3142,7 @@
       "description": "",
       "family": "moonshine",
       "parameters": "62M",
-      "license": "mit",
+      "license": "other",
       "languages": [
         "uk"
       ],
@@ -3184,7 +3184,7 @@
       "description": "",
       "family": "moonshine",
       "parameters": "62M",
-      "license": "mit",
+      "license": "other",
       "languages": [
         "vi"
       ],
@@ -3226,7 +3226,7 @@
       "description": "",
       "family": "moonshine",
       "parameters": "62M",
-      "license": "mit",
+      "license": "other",
       "languages": [
         "zh"
       ],
@@ -3436,7 +3436,7 @@
       "description": "",
       "family": "moonshine",
       "parameters": "27M",
-      "license": "mit",
+      "license": "other",
       "languages": [
         "ar"
       ],
@@ -3478,7 +3478,7 @@
       "description": "",
       "family": "moonshine",
       "parameters": "27M",
-      "license": "mit",
+      "license": "other",
       "languages": [
         "ja"
       ],
@@ -3520,7 +3520,7 @@
       "description": "",
       "family": "moonshine",
       "parameters": "27M",
-      "license": "mit",
+      "license": "other",
       "languages": [
         "ko"
       ],
@@ -3562,7 +3562,7 @@
       "description": "",
       "family": "moonshine",
       "parameters": "27M",
-      "license": "mit",
+      "license": "other",
       "languages": [
         "uk"
       ],
@@ -3604,7 +3604,7 @@
       "description": "",
       "family": "moonshine",
       "parameters": "27M",
-      "license": "mit",
+      "license": "other",
       "languages": [
         "vi"
       ],
@@ -3646,7 +3646,7 @@
       "description": "",
       "family": "moonshine",
       "parameters": "27M",
-      "license": "mit",
+      "license": "other",
       "languages": [
         "zh"
       ],
